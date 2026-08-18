@@ -1,3 +1,5 @@
+
+
 # DEPRECATED
 https://github.com/facebook/react-native/commit/e1df3c878203fbed6cdf541849ab3ad490b8c93f
 # react-native-ratioview [![npm version](https://badge.fury.io/js/react-native-ratioview.svg)](https://badge.fury.io/js/react-native-ratioview)
@@ -12,7 +14,7 @@ High performance aspect ratio layout container
 ### Manual install
 #### Android
 1. `npm i react-native-ratioview --save`
-2. Open up `android/app/src/main/java/[...]/MainApplication.java
+2. Open up `android/app/src/main/java/[...]/MainApplication.java`
 Add `new ReactRatioViewPackage()` to the list returned by the `getPackages()` method
 
 3. Append the following lines to `android/settings.gradle`:
